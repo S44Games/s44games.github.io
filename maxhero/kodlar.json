@@ -1,4 +1,18 @@
 { "kodlar": [
+    { "kod": "MAX-MTRF-J5VJ", "elmas": 5000, "altin": 100000, "demir": 100, "parcalar": [
+        1520,
+        0,
+        0,
+        0,
+        0
+      ], "gorunusseti": [
+        3
+      ], "kahraman": [
+        0
+      ], "sandiklar": [
+        0,
+        30
+      ] },
     { "kod": "MAX-6WJN-XCJD", "elmas": 1000, "altin": 5000, "demir": 100, "sandiklar": [
         0,
         10
