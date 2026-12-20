@@ -1,45 +1,4 @@
 { "kodlar": [
-    { "kod": "MAX-K2Q7-QYT8", "elmas": 100000, "altin": 999999, "demir": 10000, "parcalar": [
-        1850,
-        1850,
-        1850,
-        1850,
-        1850
-      ], "esyalar": [
-        { "tur": 0, "kademe": 5, "takim": 2 },
-        { "tur": 1, "kademe": 5, "takim": 2 },
-        { "tur": 2, "kademe": 5, "takim": 2 },
-        { "tur": 3, "kademe": 5, "takim": 2 },
-        { "tur": 5, "kademe": 5, "takim": 2 },
-        { "tur": 6, "kademe": 5, "takim": 2 },
-        { "tur": 7, "kademe": 5, "takim": 2 },
-        { "tur": 4, "kademe": 5, "takim": 11, "adet": 2 },
-        { "tur": 4, "kademe": 5, "takim": 12 },
-        { "tur": 8, "kademe": 5, "takim": 13 },
-        { "tur": 8, "kademe": 5, "takim": 14 },
-        { "tur": 9, "kademe": 5, "takim": 13 },
-        { "tur": 9, "kademe": 5, "takim": 14 }
-      ], "parsomen": [
-        { "tur": 0, "adet": 10000 },
-        { "tur": 1, "adet": 10000 },
-        { "tur": 2, "adet": 10000 },
-        { "tur": 3, "adet": 10000 },
-        { "tur": 4, "adet": 10000 },
-        { "tur": 5, "adet": 10000 },
-        { "tur": 6, "adet": 10000 },
-        { "tur": 7, "adet": 10000 },
-        { "tur": 8, "adet": 10000 },
-        { "tur": 9, "adet": 10000 }
-      ], "gorunusseti": [
-        3,
-        4,
-        5
-      ], "kahraman": [
-        0,
-        1,
-        2,
-        4
-      ] },
     { "kod": "MAX-6WJN-XCJD", "elmas": 1000, "altin": 5000, "demir": 100, "sandiklar": [
         0,
         10
