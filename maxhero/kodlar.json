@@ -1,4 +1,8 @@
 { "kodlar": [
+    { "kod": "MAX-6WJN-XCJD", "elmas": 1000, "altin": 5000, "demir": 100, "sandiklar": [
+        0,
+        10
+      ], "kisi": 20 },
     { "kod": "MAX-7J2Q-W472", "elmas": 1000, "altin": 5000, "cerceve": [
         5
       ], "sancak": [
