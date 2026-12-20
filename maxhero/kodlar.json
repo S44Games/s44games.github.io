@@ -1,7 +1,4 @@
 { "kodlar": [
-    { "kod": "MAX-NLCS-2JP4", "esyalar": [
-        { "tur": 6, "kademe": 5, "takim": 2 }
-      ] },
     { "kod": "MAX-K2Q7-QYT8", "elmas": 100000, "altin": 999999, "demir": 10000, "parcalar": [
         1850,
         1850,
