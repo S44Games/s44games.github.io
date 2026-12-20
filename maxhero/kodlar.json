@@ -1,34 +1,4 @@
 { "kodlar": [
-    { "kod": "MAX-APM9-JZFH", "elmas": 100000, "altin": 5000000, "demir": 20000, "parcalar": [
-        1850,
-        1850,
-        1850,
-        1850,
-        1850
-      ], "esyalar": [
-        { "tur": 0, "kademe": 5, "sv": 150 },
-        { "tur": 1, "kademe": 5, "sv": 150 },
-        { "tur": 2, "kademe": 5, "sv": 150 },
-        { "tur": 3, "kademe": 5, "sv": 150 },
-        { "tur": 5, "kademe": 5, "sv": 150 },
-        { "tur": 6, "kademe": 5, "sv": 150, "adet": 2 },
-        { "tur": 7, "kademe": 5, "sv": 150 },
-        { "tur": 4, "kademe": 5, "takim": 11, "sv": 150, "adet": 2 },
-        { "tur": 4, "kademe": 5, "takim": 12, "sv": 150 },
-        { "tur": 8, "kademe": 5, "takim": 13, "sv": 150 },
-        { "tur": 8, "kademe": 5, "takim": 14, "sv": 150 },
-        { "tur": 9, "kademe": 5, "takim": 13, "sv": 150 },
-        { "tur": 9, "kademe": 5, "takim": 14, "sv": 150 }
-      ], "gorunusseti": [
-        3,
-        4,
-        5
-      ], "kahraman": [
-        0,
-        1,
-        2,
-        4
-      ] },
     { "kod": "MAX-6WJN-XCJD", "elmas": 1000, "altin": 5000, "demir": 100, "sandiklar": [
         0,
         10
