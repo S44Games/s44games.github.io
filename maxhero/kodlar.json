@@ -1,4 +1,14 @@
 { "kodlar": [
+    { "kod": "MAX-7J2Q-W472", "elmas": 1000, "altin": 5000, "cerceve": [
+        5
+      ], "sancak": [
+        5
+      ], "kart": [
+        5
+      ], "sandiklar": [
+        0,
+        10
+      ], "kisi": 20 },
     { "kod": "MAX-H8TQ-JKYJ", "elmas": 1000, "altin": 5000, "demir": 50, "sandik": 1, "kisi": 100 }
   ]
 }
